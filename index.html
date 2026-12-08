@@ -387,7 +387,7 @@
                         <p>${law.description}</p>
                         ${changelogHtml}
                         <div class="law-card-footer">
-                            <a href="${law.url}" target="_blank" rel="noopener">查看官方来源 →</a>
+                            <a href="${(law.url || '').split(';')[0]}" target="_blank" rel="noopener">查看官方来源 →</a>
                             <span class="law-meta">${law.owner || ''} · ${law.frequency || '每月'} · 上次检查：${law.last_checked || '未检查'}</span>
                         </div>
                     `;
